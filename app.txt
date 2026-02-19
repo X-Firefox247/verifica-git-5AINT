@@ -1,1 +1,2 @@
 String riga="riga di codice di test";
+String riga2="seconda riga di codice";
